@@ -15,7 +15,7 @@ The same tools are also available as a REST API and as an MCP server for Claude 
 You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) and an [Anthropic API key](https://console.anthropic.com).
 
 ```bash
-git clone https://github.com/tomasvenda/workshop-assistant.git
+git clone https://github.com/tomasvenda/agent-prototype.git
 cd workshop-assistant
 cp .env.example .env
 ```
