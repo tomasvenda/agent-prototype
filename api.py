@@ -20,7 +20,7 @@ conversations: dict[str, list] = {}
 
 
 # ======================================================================
-# CHAT (from Step 2, unchanged)
+# CHAT
 # ======================================================================
 
 class ChatRequest(BaseModel):
@@ -61,7 +61,7 @@ def reset_chat(session_id: str):
 
 
 # ======================================================================
-# APPOINTMENTS (new in Step 3)
+# APPOINTMENTS 
 # ======================================================================
 
 ServiceType = Literal[
